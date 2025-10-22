@@ -13,6 +13,12 @@
     "astro": "^5.14.3"
   },
   "devDependencies": {
-    "wrangler": "^4.42.1"
+    "wrangler": "^4.44.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@cloudflare/unenv-preset": "2.7.5",
+      "wrangler": "4.40.3"
+    }
   }
 }
